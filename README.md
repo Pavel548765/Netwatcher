@@ -135,15 +135,9 @@ Make sure the required utilities are installed:
 
 __tcping, curl, uci, lua, python(3.11+), passwall2, bind-dig(or a similar one)__
 
-Copy all *.py files from this repository (except data.py) into
-/usr/share/netwatcher/. Then copy data.py there as well. Place
-config.toml into /etc/netwatcher/ with permissions 600, owner root.
+/:# ./netwatcher_insatll.sh
 
-To run the program on a schedule, use cron:
-
-__*/2 * * * * flock -n /tmp/netwatcher.lock /usr/bin/python3.13 /usr/share/netwatcher/netwatcher.py >> /dev/null 2>&1__
-
-(runs every two minutes, flock prevents parallel execution)
+Then check and сonfigure /etc/netwatcher/config.toml
 
 ## Notes
 - **`[checks]`** also holds the preflight targets:
