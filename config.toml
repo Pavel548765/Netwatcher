@@ -60,7 +60,7 @@ dns_check_dnssec  = true
 dns_fallbacks = [
     "77.88.8.8",       # Yandex DNS
     "77.88.8.1",       # Yandex DNS
-    "",   #Your provider's if exists 
+    "",   # Your provider's DNS if exists 
 ]
 
 
